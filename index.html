@@ -15,7 +15,7 @@
       "
     >
       <p style="margin-left: 16px;">KyleOS</p>
-      <p style="margin-right: 16px;">24/03/2026 02:46PM</p>
+      <p style="margin-right: 16px;" id="time-element"></p>
     </div>
 
     <div
@@ -47,5 +47,15 @@
         the WebOS sidequest for Flavortown.
       </p>
     </div>
+
+    <script>
+      function updateTime() {
+        var currentTime = new Date().toLocaleString();
+        var timeText = document.querySelector("#time-element");
+        timeText.innerHTML = currentTime;
+      }
+
+      setInterval(updateTime, 500);
+    </script>
   </body>
 </html>
